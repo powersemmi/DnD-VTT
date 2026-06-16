@@ -1,4 +1,4 @@
-FROM lukemathwalker/cargo-chef:latest-rust-1.92.0 AS chef
+FROM lukemathwalker/cargo-chef:latest-rust-1.96.0 AS chef
 WORKDIR /app
 RUN apt-get update && apt-get install -y musl-tools musl-dev
 RUN rustup target add x86_64-unknown-linux-musl
